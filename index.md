@@ -1,6 +1,6 @@
 # Privacy Policy for TUHESNOW
 
-**Last updated: November 12, 2026**
+**Last updated: December 22, 2026**
 
 This policy explains how TUHESNOW processes information for productivity features, subscriptions, optional synchronization, local diagnostics and earlier optional usage analytics, and the choices and rights available to you.
 
@@ -91,7 +91,13 @@ TUHESNOW uses RevenueCat, Inc. for purchase validation, subscription status, ent
 
 RevenueCat receives a generated anonymous App User ID and may process receipts or transaction information, product and transaction identifiers, purchase/renewal/expiration/refund status, timestamps, app/build and operating-system information, device and runtime information, storefront, preferred locales and related request metadata. The installed Apple SDK sends the Identifier for Vendor (IDFV), when available, in request metadata. Network requests also expose connection information such as the source IP address to the receiving infrastructure.
 
-“Anonymous App User ID” is RevenueCat's term for a generated identifier; it does not mean that no technical identifiers or transaction records are processed. TUHESNOW supplies no custom account ID, contact Customer Attributes, advertising ID or iCloud identifier. No RevenueCat webhooks or external integrations are currently enabled. RevenueCat's dashboard can provide subscription statistics in addition to entitlement management. TUHESNOW does not use RevenueCat for advertising or cross-app advertising tracking.
+“Anonymous App User ID” is RevenueCat's term for a generated identifier; it does not mean that no technical identifiers or transaction records are processed. TUHESNOW supplies no custom account ID, contact Customer Attributes, advertising ID or iCloud identifier. RevenueCat's dashboard can provide subscription statistics in addition to entitlement management. TUHESNOW does not use RevenueCat for advertising or cross-app advertising tracking.
+
+If you enter an Influencer code, the app sends the code, your App Store country and an Apple-signed app transaction to our server hosted by Cloudflare at affiliate.tuhesnow.com to check the code and offer eligibility. When you select an eligible purchase, it also sends the product, regular and discounted prices, and currency. Without an Influencer code, the app does not contact this server. Requests expose connection information such as your IP address to the hosting infrastructure.
+
+RevenueCat sends purchase events to this server through a webhook, including events for purchases without an Influencer code. Events for products outside the Influencer offer catalog are rejected and not stored. For eligible Influencer offers, the server verifies purchase information with Apple and records pseudonymous identifiers, product, price, currency and purchase time to attribute purchases and manage commissions. Events for Influencer offer products that cannot be attributed may be stored for review. Names and email addresses are not sent as part of this Influencer code process.
+
+When you tap to buy with an Influencer code and the checkout is approved, the server stores a purchase attempt before the purchase is completed. This record remains even if you do not complete the purchase. Purchase and purchase-attempt data is kept while a commission relating to the purchase remains outstanding, then for as long as legal retention obligations require, and is deleted afterwards.
 
 ## 12. Optional Usage Analytics
 
@@ -144,6 +150,7 @@ Calendar, microphone, notifications and media selection also depend on the relev
 Depending on your use, information is processed by or through:
 - Apple Inc. and relevant affiliates: App Store transactions, iCloud/CloudKit, system notifications and other platform services.
 - RevenueCat, Inc.: subscription validation, entitlements and subscription-related records and reporting.
+- Cloudflare, Inc.: hosting of the server that checks Influencer codes and records related purchases.
 - TelemetryDeck GmbH: usage analytics from earlier opted-in versions; remote analytics is disabled in this version.
 - Calendar, Files and communications providers you use: requested exports, synchronization or support communications.
 
@@ -152,6 +159,8 @@ Providers have different contractual roles and terms; they are not all described
 ## 17. International Data Processing
 
 The controller is based in Georgia. Provider processing can take place in other countries, including the United States for RevenueCat and its infrastructure. RevenueCat publishes a data-processing addendum describing safeguards for applicable transfers, including standard contractual clauses. That published document is not, by itself, confirmation that any particular agreement has been separately executed for TUHESNOW. You can contact us for information about applicable transfer arrangements and available copies.
+
+Cloudflare, Inc. hosts the server used for Influencer codes and related purchase records, so this processing can also take place in other countries, including the United States.
 
 TelemetryDeck states that its analytics infrastructure is hosted within the European Union. This statement concerns its analytics service, not a guarantee that every external website, support tool or email provider uses EU-only processing. Apple's processing locations and safeguards depend on the Apple services used and its applicable privacy documentation.
 
